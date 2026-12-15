@@ -50,3 +50,6 @@ To understand and implement Git version control best practices.
 
 Learned Git version control, branching, merging, and collaboration using GitHub.
 
+Devops Internship
+Lekshmi A
+
